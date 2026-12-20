@@ -4702,3 +4702,12 @@ input[type="checkbox"] {
 /* ==========================================
    FIM DA COMPATIBILIDADE COM IOS
 ========================================== */
+/* ==========================================
+   31 - OCULTAR BOTÃO EXTRA DA HOME
+========================================== */
+
+#pagina-home #btn-presenca-home {
+
+    display: none !important;
+
+}
