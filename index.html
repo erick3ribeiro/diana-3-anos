@@ -1,0 +1,1460 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <meta name="theme-color" content="#192E23">
+
+    <title>Diana | Floresta Encantada</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- BLOQUEIO PARA COMPUTADORES -->
+
+    <section id="bloqueio-desktop" hidden>
+
+        <div class="aviso-desktop">
+
+            <h1>Uma aventura na palma da sua mão!</h1>
+
+            <p>
+                A floresta encantada da Diana foi preparada
+                especialmente para o seu celular.
+            </p>
+
+            <p>
+                Acesse pelo seu smartphone para continuar.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TELA 01: ABERTURA MUSICAL -->
+
+    <section id="tela-abertura" class="tela">
+
+        <div class="fundo-abertura"></div>
+
+        <div class="camada-escura"></div>
+
+        <div id="particulas"></div>
+
+        <main class="conteudo-abertura">
+
+            <span class="subtitulo">
+                Uma aventura encantada
+            </span>
+
+            <h1 class="titulo-abertura">
+    O encanto dos 3 anos
+</h1>
+
+            <div class="desafio-musical">
+
+                <h3>O segredo da floresta</h3>
+
+                <p>
+                    Para entrar nesse conto de fadas,
+                    você precisa cantar uma música!
+                </p>
+
+                <div class="letra-musica">
+
+                    <p>Pela estrada fora</p>
+
+                    <p>Eu vou bem sozinha</p>
+
+                    <p>Levar esses doces</p>
+
+                    <p>Para a vovozinha</p>
+
+                </div>
+
+                <button id="btn-microfone"
+                        type="button"
+                        aria-label="Ativar microfone">
+
+                    <svg width="32" height="32"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         aria-hidden="true">
+
+                        <rect x="9" y="2"
+                              width="6" height="12"
+                              rx="3"/>
+
+                        <path d="M5 10v2a7 7 0 0 0 14 0v-2"/>
+
+                        <path d="M12 19v3M8 22h8"/>
+
+                    </svg>
+
+                </button>
+
+                <p id="status-voz" aria-live="polite">
+                    Toque no microfone para cantar
+                </p>
+
+                <progress id="progresso-voz"
+                          value="0"
+                          max="100">
+                </progress>
+
+            </div>
+
+        </main>
+
+    </section>
+
+
+    <!-- TELA 02: SITE PRINCIPAL -->
+
+    <section id="site-principal" hidden>
+
+        <header class="cabecalho">
+
+            <h2>Diana</h2>
+
+            <span>Floresta Encantada</span>
+
+        </header>
+
+
+        <!-- PÁGINA HOME -->
+
+        <main id="pagina-home" class="pagina">
+
+            <div class="fundo-home"></div>
+
+            <div class="conteudo-home">
+
+                <h1>Bem-vindo à floresta encantada!</h1>
+
+                <p>
+                    Uma aventura muito especial
+                    está esperando por você.
+                </p>
+
+                <div class="informacoes-evento">
+
+                    <p id="data-evento">
+                        Data a definir
+                    </p>
+
+                    <p id="horario-evento">
+                        Horário a definir
+                    </p>
+
+                </div>
+
+
+                <!-- CONFIRMAÇÃO DE PRESENÇA -->
+
+                <section id="confirmacao-presenca">
+
+                    <h2>Confirme sua presença</h2>
+
+                    <p>
+                        Sua presença tornará esse
+                        momento ainda mais especial.
+                    </p>
+
+                    <label for="lista-convidados">
+                        Selecione seu nome
+                    </label>
+
+                    <select id="lista-convidados">
+
+                        <option value="">
+                            Encontre seu nome
+                        </option>
+
+                    </select>
+
+                    <div id="opcoes-acompanhantes">
+                    </div>
+
+                    <button id="btn-confirmar"
+                            type="button"
+                            disabled>
+                        Confirmar presença
+                    </button>
+
+                    <p id="status-presenca"
+                       aria-live="polite"></p>
+
+                </section>
+
+            </div>
+
+        </main>
+
+
+<!-- ======================================
+     PÁGINA - CONHEÇA A DIANA
+======================================= -->
+
+<section id="pagina-diana"
+         class="pagina pagina-diana"
+         hidden>
+
+    <div class="brilhos-diana"
+         aria-hidden="true">
+    </div>
+
+    <article class="conteudo-diana">
+
+        <!-- DECORAÇÃO FLORAL SUPERIOR -->
+
+        <svg class="ornamento-diana"
+             viewBox="0 0 320 80"
+             aria-hidden="true">
+
+            <defs>
+
+                <g id="flor-diana">
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#8C1428"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#A3273C"
+                             transform="rotate(72)"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#8C1428"
+                             transform="rotate(144)"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#A3273C"
+                             transform="rotate(216)"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#8C1428"
+                             transform="rotate(288)"/>
+
+                    <circle r="3"
+                            fill="#D6B478"/>
+
+                </g>
+
+                <g id="ramo-diana">
+
+                    <path d="M5 10 Q45 70 135 48"
+                          fill="none"
+                          stroke="#71805B"
+                          stroke-width="1.3"/>
+
+                    <ellipse cx="30" cy="30"
+                             rx="13" ry="4"
+                             fill="#496448"
+                             transform="rotate(30 30 30)"/>
+
+                    <ellipse cx="55" cy="45"
+                             rx="13" ry="4"
+                             fill="#58734F"
+                             transform="rotate(-25 55 45)"/>
+
+                    <ellipse cx="82" cy="52"
+                             rx="13" ry="4"
+                             fill="#496448"
+                             transform="rotate(25 82 52)"/>
+
+                    <ellipse cx="113" cy="50"
+                             rx="13" ry="4"
+                             fill="#58734F"
+                             transform="rotate(-25 113 50)"/>
+
+                    <use href="#flor-diana"
+                         x="25" y="18"/>
+
+                    <use href="#flor-diana"
+                         x="80" y="42"/>
+
+                </g>
+
+            </defs>
+
+            <use href="#ramo-diana"/>
+
+            <use href="#ramo-diana"
+                 transform="translate(320 0) scale(-1 1)"/>
+
+            <path d="M160 30
+                     L168 38
+                     L160 46
+                     L152 38 Z"
+                  fill="none"
+                  stroke="#D6B478"/>
+
+        </svg>
+
+
+        <!-- TÍTULOS -->
+
+        <span class="subtitulo-diana">
+
+            O encanto dos 3 anos
+
+        </span>
+
+        <h1 class="titulo-diana">
+
+            Conheça a Diana
+
+        </h1>
+
+        <div class="divisor-diana">
+
+            <span></span>
+
+        </div>
+
+
+        <!-- HISTÓRIA DA DIANA -->
+
+        <div class="historia-diana">
+
+            <p class="primeiro-paragrafo">
+
+                Era uma vez uma pequena menina,
+                cheia de personalidade, curiosidade
+                e imaginação, que transforma cada dia
+                em uma nova aventura. Essa é a nossa
+                Diana, que está prestes a completar
+                seus 3 aninhos!
+
+            </p>
+
+
+            <p>
+
+                Apaixonada por descobrir o mundo,
+                Diana adora
+                <strong>brinquedos de madeira</strong>,
+                especialmente os das marcas Janod,
+                Brastoy e Bup Baby. Os
+                <strong>jogos infantis e livros
+                magnéticos da Janod</strong>
+                também estão entre seus favoritos.
+                Ela já possui alguns livros em sua
+                coleção, então vale consultar a
+                mamãe para conhecer os que ainda
+                não tem.
+
+            </p>
+
+
+            <p>
+
+                Em seu universo de faz de conta,
+                as <strong>bonecas e Barbies</strong>
+                são companheiras de grandes aventuras.
+                Vaidosa e cheia de estilo,
+                nossa pequena ama
+                <strong>bolsinhas e maquiagens
+                infantis</strong>,
+                e adora se produzir como uma
+                verdadeira mocinha.
+
+            </p>
+
+
+            <p>
+
+                Diana também está descobrindo
+                sua paixão pela fotografia.
+                Basta encontrar o celular da mamãe
+                para sair registrando tudo ao seu redor.
+                Quem sabe uma
+                <strong>câmera fotográfica infantil</strong>
+                não seja o próximo passo dessa
+                pequena fotógrafa?
+
+            </p>
+
+
+            <p>
+
+                Entre tantas histórias e personagens
+                encantadores, a
+                <strong>Minnie e a Bluey</strong>
+                conquistaram um lugar especial
+                em seu coração. Tudo que envolve
+                essas duas personagens é motivo
+                de alegria!
+
+            </p>
+
+
+            <p>
+
+                E não se enganem com a idade:
+                nossa pequena está crescendo
+                tão rápido que já veste
+                <strong>roupas tamanho 6 anos</strong>
+                e calça
+                <strong>sapatos tamanho 26</strong>.
+                Sim, tudo isso com apenas 3 aninhos!
+
+            </p>
+
+
+            <p>
+
+                Esse é um pedacinho do encantado
+                mundo da Diana, repleto de descobertas,
+                brincadeiras, sorrisos e muito amor.
+
+            </p>
+
+
+            <p>
+
+                Caso queira presenteá-la,
+                essas são algumas inspirações
+                que certamente farão seus
+                olhinhos brilharem.
+                Mas lembre-se:
+                o presente mais especial será
+                a sua presença, celebrando conosco
+                mais um capítulo dessa linda história.
+
+            </p>
+
+
+            <div class="divisor-diana">
+
+                <span></span>
+
+            </div>
+
+
+            <p class="frase-final-diana">
+
+                <strong>
+
+                    E que venham novas aventuras,
+                    pequenas descobertas e muitos
+                    momentos felizes!
+
+                </strong>
+
+                ❤️
+
+            </p>
+
+        </div>
+
+
+        <!-- DECORAÇÃO FLORAL INFERIOR -->
+
+        <svg class="ornamento-diana
+                    ornamento-inferior-diana"
+             viewBox="0 0 320 80"
+             aria-hidden="true">
+
+            <use href="#ramo-diana"
+                 transform="translate(0 80) scale(1 -1)"/>
+
+            <use href="#ramo-diana"
+                 transform="translate(320 80) scale(-1 -1)"/>
+
+        </svg>
+
+        <span class="assinatura-diana">
+
+            Com amor, família da Diana.
+
+        </span>
+
+    </article>
+
+</section>
+
+<!-- FIM DA PÁGINA CONHEÇA A DIANA -->
+
+<!-- ======================================
+     PÁGINA - INFORMAÇÕES DA FESTA
+======================================= -->
+
+<section id="pagina-informacoes"
+         class="pagina pagina-informacoes"
+         hidden>
+
+    <!-- PARTÍCULAS DOURADAS -->
+
+    <div class="brilhos-diana"
+         aria-hidden="true">
+    </div>
+
+
+    <article class="conteudo-festa">
+
+
+        <!-- DECORAÇÃO FLORAL SUPERIOR -->
+
+        <svg class="ornamento-festa"
+             viewBox="0 0 320 80"
+             aria-hidden="true">
+
+            <defs>
+
+                <g id="flor-festa">
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#8C1428"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#A3273C"
+                             transform="rotate(72)"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#8C1428"
+                             transform="rotate(144)"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#A3273C"
+                             transform="rotate(216)"/>
+
+                    <ellipse cy="-6"
+                             rx="5" ry="8"
+                             fill="#8C1428"
+                             transform="rotate(288)"/>
+
+                    <circle r="3"
+                            fill="#D6B478"/>
+
+                </g>
+
+
+                <g id="ramo-festa">
+
+                    <path d="M5 10 Q45 70 135 48"
+                          fill="none"
+                          stroke="#71805B"
+                          stroke-width="1.3"/>
+
+                    <ellipse cx="30" cy="30"
+                             rx="13" ry="4"
+                             fill="#496448"
+                             transform="rotate(30 30 30)"/>
+
+                    <ellipse cx="55" cy="45"
+                             rx="13" ry="4"
+                             fill="#58734F"
+                             transform="rotate(-25 55 45)"/>
+
+                    <ellipse cx="82" cy="52"
+                             rx="13" ry="4"
+                             fill="#496448"
+                             transform="rotate(25 82 52)"/>
+
+                    <ellipse cx="113" cy="50"
+                             rx="13" ry="4"
+                             fill="#58734F"
+                             transform="rotate(-25 113 50)"/>
+
+                    <use href="#flor-festa"
+                         x="25" y="18"/>
+
+                    <use href="#flor-festa"
+                         x="80" y="42"/>
+
+                </g>
+
+            </defs>
+
+            <use href="#ramo-festa"/>
+
+            <use href="#ramo-festa"
+                 transform="translate(320 0) scale(-1 1)"/>
+
+            <path d="M160 30
+                     L168 38
+                     L160 46
+                     L152 38 Z"
+                  fill="none"
+                  stroke="#D6B478"/>
+
+        </svg>
+
+
+        <!-- DATA DA FESTA -->
+
+        <div class="data-festa">
+
+            <span class="subtitulo-festa">
+
+                Reserve esta data
+
+            </span>
+
+            <span class="dia-semana-festa">
+
+                Sábado
+
+            </span>
+
+            <span class="numero-dia-festa">
+
+                13
+
+            </span>
+
+            <h1 class="mes-ano-festa">
+
+                Fevereiro de 2027
+
+            </h1>
+
+        </div>
+
+
+        <!-- DIVISOR DOURADO -->
+
+        <div class="divisor-diana">
+
+            <span></span>
+
+        </div>
+
+
+        <!-- HORÁRIO -->
+
+        <div class="horario-festa">
+
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.3"
+                 aria-hidden="true">
+
+                <circle cx="12"
+                        cy="12"
+                        r="9"/>
+
+                <path d="M12 6V12L16 14"
+                      stroke-linecap="round"/>
+
+            </svg>
+
+            <span>12h00</span>
+
+        </div>
+
+        <p class="descricao-horario">
+
+            Ao meio-dia
+
+        </p>
+
+
+        <!-- MENSAGEM -->
+
+        <div class="mensagem-festa">
+
+            <h2>Um dia de muita magia!</h2>
+
+            <p>
+
+                Esperamos você para celebrar
+                conosco o encanto dos 3 anos
+                da Diana.
+
+            </p>
+
+        </div>
+
+
+        <!-- PAINEL DE LOCALIZAÇÃO -->
+
+        <div class="painel-localizacao">
+
+
+            <svg class="icone-localizacao"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.3"
+                 aria-hidden="true">
+
+                <path d="M20 10
+                         C20 16 12 22 12 22
+                         S4 16 4 10
+                         A8 8 0 1 1 20 10Z"/>
+
+                <circle cx="12"
+                        cy="10"
+                        r="3"/>
+
+            </svg>
+
+
+            <span class="subtitulo-festa">
+
+                Local da comemoração
+
+            </span>
+
+
+            <h2 class="nome-local-festa">
+
+                Mundo Mágico Festas
+
+            </h2>
+
+
+           
+            <!-- BOTÃO COMO CHEGAR -->
+
+            <a class="btn-como-chegar"
+
+               href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x935ef13796454191:0x4f8587b83444bf75?entry=s&amp;hl=pt"
+
+               target="_blank"
+
+               rel="noopener noreferrer">
+
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M22 2
+                             L15 22
+                             L11 13
+                             L2 9Z"/>
+
+                    <path d="M22 2L11 13"/>
+
+                </svg>
+
+                <span>Como chegar</span>
+
+            </a>
+
+
+           <p class="legenda-mapa">
+
+    Toque no botão para abrir a
+    localização no Google Maps.
+
+</p>
+
+        </div>
+
+
+        <!-- DECORAÇÃO FLORAL INFERIOR -->
+
+        <svg class="ornamento-festa
+                    ornamento-inferior-festa"
+
+             viewBox="0 0 320 80"
+
+             aria-hidden="true">
+
+            <use href="#ramo-festa"
+                 transform="translate(0 80) scale(1 -1)"/>
+
+            <use href="#ramo-festa"
+                 transform="translate(320 80) scale(-1 -1)"/>
+
+        </svg>
+
+
+        <!-- ENCERRAMENTO -->
+
+        <p class="encerramento-festa">
+
+            Esperamos por você nessa
+            aventura encantada!
+
+        </p>
+
+
+    </article>
+
+</section>
+
+<!-- FIM DA PÁGINA INFORMAÇÕES DA FESTA -->
+
+<!-- ======================================
+     PÁGINA - CONFIRMAÇÃO DE PRESENÇA
+======================================= -->
+
+<section id="pagina-presenca"
+         class="pagina pagina-presenca"
+         hidden>
+
+    <div class="brilhos-diana"
+         aria-hidden="true">
+    </div>
+
+    <article class="conteudo-presenca">
+
+        <!-- DECORAÇÃO FLORAL SUPERIOR -->
+
+        <svg class="ornamento-presenca"
+             viewBox="0 0 320 80"
+             aria-hidden="true">
+
+            <defs>
+
+                <g id="flor-rsvp">
+
+                    <ellipse cy="-6" rx="5" ry="8"
+                             fill="#8C1428"/>
+
+                    <ellipse cy="-6" rx="5" ry="8"
+                             fill="#A3273C"
+                             transform="rotate(72)"/>
+
+                    <ellipse cy="-6" rx="5" ry="8"
+                             fill="#8C1428"
+                             transform="rotate(144)"/>
+
+                    <ellipse cy="-6" rx="5" ry="8"
+                             fill="#A3273C"
+                             transform="rotate(216)"/>
+
+                    <ellipse cy="-6" rx="5" ry="8"
+                             fill="#8C1428"
+                             transform="rotate(288)"/>
+
+                    <circle r="3" fill="#D6B478"/>
+
+                </g>
+
+                <g id="ramo-rsvp">
+
+                    <path d="M5 10 Q45 70 135 48"
+                          fill="none"
+                          stroke="#71805B"
+                          stroke-width="1.3"/>
+
+                    <ellipse cx="30" cy="30"
+                             rx="13" ry="4"
+                             fill="#496448"
+                             transform="rotate(30 30 30)"/>
+
+                    <ellipse cx="55" cy="45"
+                             rx="13" ry="4"
+                             fill="#58734F"
+                             transform="rotate(-25 55 45)"/>
+
+                    <ellipse cx="82" cy="52"
+                             rx="13" ry="4"
+                             fill="#496448"
+                             transform="rotate(25 82 52)"/>
+
+                    <ellipse cx="113" cy="50"
+                             rx="13" ry="4"
+                             fill="#58734F"
+                             transform="rotate(-25 113 50)"/>
+
+                    <use href="#flor-rsvp"
+                         x="25" y="18"/>
+
+                    <use href="#flor-rsvp"
+                         x="80" y="42"/>
+
+                </g>
+
+            </defs>
+
+            <use href="#ramo-rsvp"/>
+
+            <use href="#ramo-rsvp"
+                 transform="translate(320 0) scale(-1 1)"/>
+
+            <path d="M160 30 L168 38
+                     L160 46 L152 38 Z"
+                  fill="none"
+                  stroke="#D6B478"/>
+
+        </svg>
+
+
+        <!-- TÍTULO -->
+
+        <span class="subtitulo-presenca">
+
+            O encanto dos 3 anos
+
+        </span>
+
+        <h1 class="titulo-presenca">
+
+            Confirme sua presença
+
+        </h1>
+
+        <p class="introducao-presenca">
+
+            Entre flores, encantos e muita alegria,
+            esperamos você para celebrar
+            os 3 anos da Diana.
+
+        </p>
+
+
+        <!-- DATA E HORÁRIO -->
+
+        <div class="evento-presenca">
+
+            <span>13 de fevereiro de 2027</span>
+
+            <strong>Sábado, às 12h00</strong>
+
+            <small>Mundo Mágico Festas</small>
+
+        </div>
+
+
+        <!-- FORMULÁRIO -->
+
+        <form id="form-rsvp"
+              class="formulario-presenca">
+
+            <label for="rsvp-nome">
+
+                Seu nome completo *
+
+            </label>
+
+            <input type="text"
+                   id="rsvp-nome"
+                   autocomplete="name"
+                   placeholder="Digite seu nome completo"
+                   maxlength="120"
+                   required>
+
+
+            <h3>Você poderá comparecer?</h3>
+
+
+            <label class="opcao-presenca">
+
+                <input type="radio"
+                       name="rsvp-resposta"
+                       value="sim"
+                       checked>
+
+                <span>Sim, estarei lá!</span>
+
+            </label>
+
+
+            <label class="opcao-presenca">
+
+                <input type="radio"
+                       name="rsvp-resposta"
+                       value="nao">
+
+                <span>
+                    Infelizmente, não poderei ir.
+                </span>
+
+            </label>
+
+
+            <!-- ACOMPANHANTES -->
+
+            <div id="rsvp-acompanhantes">
+
+                <div class="divisor-diana">
+                    <span></span>
+                </div>
+
+                <h2>Quem vem com você?</h2>
+
+
+                <!-- CONTADORES -->
+
+                <div class="contadores-presenca">
+
+                    <div class="grupo-contador">
+
+                        <label>Adultos</label>
+
+                        <div class="contador-presenca">
+
+                            <button type="button"
+                                    id="rsvp-adulto-menos"
+                                    aria-label="Remover adulto">
+                                −
+                            </button>
+
+                            <output id="rsvp-total-adultos">
+                                1
+                            </output>
+
+                            <button type="button"
+                                    id="rsvp-adulto-mais"
+                                    aria-label="Adicionar adulto">
+                                +
+                            </button>
+
+                        </div>
+
+                        <small>Incluindo você</small>
+
+                    </div>
+
+
+                    <div class="grupo-contador">
+
+                        <label>Crianças</label>
+
+                        <div class="contador-presenca">
+
+                            <button type="button"
+                                    id="rsvp-crianca-menos"
+                                    aria-label="Remover criança">
+                                −
+                            </button>
+
+                            <output id="rsvp-total-criancas">
+                                0
+                            </output>
+
+                            <button type="button"
+                                    id="rsvp-crianca-mais"
+                                    aria-label="Adicionar criança">
+                                +
+                            </button>
+
+                        </div>
+
+                        <small>Quantidade total</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NOMES DOS ADULTOS -->
+
+                <div class="grupo-convidados">
+
+                    <h2>Adultos</h2>
+
+                    <label for="rsvp-adulto-principal">
+
+                        Adulto 01 — Você
+
+                    </label>
+
+                    <input type="text"
+                           id="rsvp-adulto-principal"
+                           placeholder="Seu nome completo"
+                           readonly>
+
+                    <div id="rsvp-campos-adultos"></div>
+
+                </div>
+
+
+                <!-- NOMES E IDADES DAS CRIANÇAS -->
+
+                <div id="rsvp-grupo-criancas"
+                     class="grupo-convidados"
+                     hidden>
+
+                    <h2>Pequenos convidados</h2>
+
+                    <div id="rsvp-campos-criancas"></div>
+
+                </div>
+
+
+                <!-- RESUMO -->
+
+                <div class="resumo-presenca">
+
+                    <span class="subtitulo-presenca">
+
+                        Resumo da confirmação
+
+                    </span>
+
+                    <div class="resumo-numeros">
+
+                        <div>
+                            <strong id="rsvp-resumo-adultos">
+                                01
+                            </strong>
+                            <small>Adultos</small>
+                        </div>
+
+                        <div>
+                            <strong id="rsvp-resumo-criancas">
+                                00
+                            </strong>
+                            <small>Crianças</small>
+                        </div>
+
+                        <div>
+                            <strong id="rsvp-resumo-total">
+                                01
+                            </strong>
+                            <small>Total</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONFIRMAÇÃO PELO WHATSAPP -->
+
+            <button type="submit"
+                    id="rsvp-enviar"
+                    class="btn-whatsapp-presenca"
+                    disabled>
+
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     aria-hidden="true">
+
+                    <path d="M21 11.5
+                             A9 9 0 0 1 8 20
+                             L3 21 L4 16
+                             A9 9 0 1 1 21 11.5Z"/>
+
+                    <path d="M9 8
+                             Q8 13 16 16
+                             L18 13 L15 11
+                             L13 13 L11 11
+                             L12 9 L10 7Z"/>
+
+                </svg>
+
+                <span id="rsvp-texto-botao">
+
+                    Confirmar pelo WhatsApp
+
+                </span>
+
+            </button>
+
+
+            <p id="rsvp-status"
+               class="status-presenca-novo"
+               aria-live="polite">
+
+                Preencha todos os campos
+                obrigatórios para continuar.
+
+            </p>
+
+            <p class="aviso-privacidade-rsvp">
+
+                Os dados informados serão utilizados
+                para organizar a lista de convidados
+                e serão enviados à família pelo WhatsApp.
+
+            </p>
+
+        </form>
+
+
+        <!-- DECORAÇÃO FLORAL INFERIOR -->
+
+        <svg class="ornamento-presenca
+                    ornamento-inferior-presenca"
+
+             viewBox="0 0 320 80"
+             aria-hidden="true">
+
+            <use href="#ramo-rsvp"
+                 transform="translate(0 80) scale(1 -1)"/>
+
+            <use href="#ramo-rsvp"
+                 transform="translate(320 80) scale(-1 -1)"/>
+
+        </svg>
+
+
+        <p class="encerramento-presenca">
+
+            O presente mais especial
+            será a sua presença.
+
+        </p>
+
+        <p class="assinatura-presenca">
+
+            Com amor, família da Diana.
+
+        </p>
+
+    </article>
+
+</section>
+
+<!-- FIM DA PÁGINA CONFIRMAÇÃO DE PRESENÇA -->
+
+        <!-- PÁGINA DE PRESENTES -->
+
+        <section id="pagina-presentes"
+                 class="pagina"
+                 hidden>
+
+            <h1>Lista de presentes</h1>
+
+            <p>
+                Escolha um presente especial para Diana.
+            </p>
+
+            <div id="lista-presentes"></div>
+
+        </section>
+
+
+        <!-- PÁGINA DE FOTOS -->
+
+        <section id="pagina-fotos"
+                 class="pagina"
+                 hidden>
+
+            <h1>Memórias encantadas</h1>
+
+            <p>
+                As fotografias dessa aventura
+                estarão disponíveis após a festa.
+            </p>
+
+            <div id="galeria-fotos"></div>
+
+        </section>
+
+
+        <!-- CONTROLE DE MÚSICA -->
+
+        <button id="btn-audio"
+                type="button"
+                aria-label="Controlar música"
+                aria-pressed="false">
+
+            Música
+
+        </button>
+
+
+        <!-- MENU INFERIOR -->
+
+        
+<!-- MENU INFERIOR -->
+
+<nav class="menu-inferior"
+     aria-label="Menu principal">
+
+    <!-- HOME -->
+
+    <button type="button"
+            class="menu-item ativo"
+            data-pagina="home">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M3 10L12 3L21 10"/>
+
+            <path d="M5 9V21H19V9"/>
+
+            <path d="M9 21V14H15V21"/>
+
+        </svg>
+
+        <span>Home</span>
+
+    </button>
+
+
+    <!-- CONHEÇA A DIANA -->
+
+    <button type="button"
+            class="menu-item"
+            data-pagina="diana">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M20.8 4.6
+                     A5.5 5.5 0 0 0 13 4.6
+                     L12 5.6
+                     L11 4.6
+                     A5.5 5.5 0 0 0 3.2 12.4
+                     L12 21
+                     L20.8 12.4
+                     A5.5 5.5 0 0 0 20.8 4.6Z"/>
+
+        </svg>
+
+        <span>Conheça a Diana</span>
+
+    </button>
+
+
+    <!-- INFORMAÇÕES DA FESTA -->
+
+    <button type="button"
+            class="menu-item"
+            data-pagina="informacoes">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <rect x="3" y="5"
+                  width="18" height="16"
+                  rx="2"/>
+
+            <path d="M7 3V7"/>
+
+            <path d="M17 3V7"/>
+
+            <path d="M3 10H21"/>
+
+            <path d="M8 14H10"/>
+
+            <path d="M14 14H16"/>
+
+        </svg>
+
+        <span>Informações da festa</span>
+
+    </button>
+
+
+    <!-- CONFIRMAÇÃO DE PRESENÇA -->
+
+    <button type="button"
+            class="menu-item"
+            data-pagina="presenca">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <rect x="3" y="5"
+                  width="18" height="14"
+                  rx="2"/>
+
+            <path d="M3 7L12 13L21 7"/>
+
+            <path d="M14 17L16 19L20 15"/>
+
+        </svg>
+
+        <span>Confirmar presença</span>
+
+    </button>
+
+</nav>
+
+    </section>
+
+
+    <!-- POP-UP: IDADE DAS CRIANÇAS -->
+
+    <dialog id="modal-criancas">
+
+        <form id="form-idades">
+
+            <h2>Pequenos convidados</h2>
+
+            <p>
+                Informe a idade das crianças
+                que estarão presentes.
+            </p>
+
+            <div id="campos-idades"></div>
+
+            <button id="btn-salvar-idades"
+                    type="submit">
+                Confirmar
+            </button>
+
+            <button id="btn-fechar-modal"
+                    type="button">
+                Voltar
+            </button>
+
+        </form>
+
+    </dialog>
+
+
+    <!-- TRILHA SONORA -->
+
+    <audio id="musica-fundo" loop preload="none">
+
+        <source
+            src="assets/audio/chapeuzinho-vermelho.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+    <!-- ARQUIVOS JAVASCRIPT -->
+
+    <script src="js/audio.js" defer></script>
+
+    <script src="js/presenca.js" defer></script>
+
+    <script src="js/voz.js" defer></script>
+
+    <script src="js/app.js" defer></script>
+
+</body>
+
+</html>
