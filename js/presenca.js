@@ -126,12 +126,13 @@
         }
 
 
-        function nomeValido(valor) {
+     function nomeValido(valor) {
 
-            const texto = limparNome(valor);
+    const texto = limparNome(valor);
 
-            return texto.split(" ").length >= 2 &&
-                /\p{L}/u.test(texto);
+    return texto.length >= 2 &&
+        /\p{L}/u.test(texto);
+
 
         }
 
@@ -169,15 +170,29 @@
                 "input"
             );
 
-            input.type = "text";
+           input.type = "text";
 
-            input.id = id;
+input.id = id;
 
-            input.placeholder = "Nome completo";
+input.name = id;
 
-            input.maxLength = 120;
+input.inputMode = "text";
 
-            input.required = true;
+input.autocomplete = "off";
+
+input.autocapitalize = "words";
+
+input.spellcheck = false;
+
+input.readOnly = false;
+
+input.disabled = false;
+
+input.placeholder = "Nome completo";
+
+input.maxLength = 120;
+
+input.required = true;
 
             container.appendChild(label);
 
