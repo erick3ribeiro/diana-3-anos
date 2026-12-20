@@ -20,9 +20,9 @@ const CONFIG_SITE = {
 
     quantidadeParticulas: 35,
 
-    dataEvento: "",
+   dataEvento: "13 de fevereiro de 2027",
 
-    horarioEvento: "",
+horarioEvento: "Sábado, às 12h00",
 
     linkLocalizacao: ""
 
