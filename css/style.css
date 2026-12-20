@@ -4659,3 +4659,46 @@ input[type="checkbox"] {
 /* ==========================================
    FIM DA CONFIRMAÇÃO DE PRESENÇA
 ========================================== */
+
+/* ==========================================
+   30 - COMPATIBILIDADE DOS INPUTS COM IOS
+========================================== */
+
+#pagina-presenca .formulario-presenca {
+
+    position: relative;
+    z-index: 5;
+    pointer-events: auto;
+
+}
+
+#pagina-presenca input[type="text"],
+#pagina-presenca select {
+
+    position: relative;
+    z-index: 6;
+
+    pointer-events: auto !important;
+
+    -webkit-user-select: text !important;
+    user-select: text !important;
+
+    -webkit-touch-callout: default;
+
+    font-size: 16px !important;
+
+    touch-action: manipulation;
+
+}
+
+#pagina-presenca .brilhos-diana,
+#pagina-presenca .brilhos-diana::before,
+#pagina-presenca .brilhos-diana::after {
+
+    pointer-events: none !important;
+
+}
+
+/* ==========================================
+   FIM DA COMPATIBILIDADE COM IOS
+========================================== */
